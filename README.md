@@ -1,5 +1,7 @@
 # LIS4761 Intro to Data Text Mining
 
+**[Open in the browser](https://zack7891.github.io/demos/text-mining/)**
+
 Course files: lab and homework reports, a Shiny app, and saved sentiment-analysis objects.
 
 ## What's here
